@@ -1,0 +1,7 @@
+aiogram==3.4.1
+apscheduler==3.10.4
+python-dotenv==1.0.1
+pytz==2024.1
+g4f==0.3.9.7
+fastapi==0.115.5
+uvicorn==0.30.6
